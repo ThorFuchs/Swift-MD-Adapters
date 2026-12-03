@@ -27,7 +27,7 @@ func run() throws {
         switch arg {
         case "--help", "-h": print("Usage: swift-md [--highlight] [--markdown-math] [--katex-node PATH --katex-module PATH] [--pele-node PATH --pele-module PATH --svg-prefix ID] [--document] [--unsafe-html] [--strict] [--output PATH] [INPUT]"); return
         case "--version":
-            print("SwiftMD development; SwiftGFM 1.1.0 (9a4176be3bda0953f4ddb91ec63de77d1ad230fa); cmark-gfm \(MarkdownEngine.backendVersion) \(MarkdownEngine.backendRevision)")
+            print("SwiftMD development; SwiftGFM \(ResolvedSwiftGFM.version) (\(ResolvedSwiftGFM.revision)); cmark-gfm \(MarkdownEngine.backendVersion) \(MarkdownEngine.backendRevision)")
             return
         case "--output", "-o": output = try value()
         case "--katex-node": nodeK = try value()
