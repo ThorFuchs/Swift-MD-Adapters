@@ -1,13 +1,13 @@
 {
-  "source_commit": "f0c14f24583d0af26921d6e058482c032719e89f",
+  "source_commit": "92e1e20f571a40099c2e2183f3a094859565e59d",
   "local_test_only": false,
   "dependencies": {
     "CORE_URL": "https://github.com/ThorFuchs/Swift-MD.git",
-    "CORE_VERSION": "1.3.0",
+    "CORE_VERSION": "1.4.0",
     "GFM_URL": "https://github.com/ThorFuchs/Swift-GFM.git",
-    "GFM_VERSION": "1.1.0",
+    "GFM_VERSION": "1.2.0",
     "HIGHLIGHT_URL": "https://github.com/ThorFuchs/Swift-Highlight.git",
-    "HIGHLIGHT_VERSION": "1.0.1",
+    "HIGHLIGHT_VERSION": "1.1.0",
     "SWIFTHTML_URL": "https://github.com/ThorFuchs/Swift-HTML.git",
     "SWIFTHTML_VERSION": "0.1.1"
   },
@@ -43,13 +43,13 @@
   "verified_public_tags": {
     "swift-gfm": {
       "url": "https://github.com/ThorFuchs/Swift-GFM.git",
-      "version": "1.1.0",
-      "revision": "9a4176be3bda0953f4ddb91ec63de77d1ad230fa"
+      "version": "1.2.0",
+      "revision": "56b02dc07cc07f143e4886c38ff521a2299e5dfd"
     },
     "swift-highlight": {
       "url": "https://github.com/ThorFuchs/Swift-Highlight.git",
-      "version": "1.0.1",
-      "revision": "71d23c52a4afe154acdcc3b8aee968f0bf1b8564"
+      "version": "1.1.0",
+      "revision": "50b0dcf73cb8c27d0d402f52efa1e294cc3d50ee"
     },
     "swift-html": {
       "url": "https://github.com/ThorFuchs/Swift-HTML.git",
@@ -58,10 +58,51 @@
     },
     "swift-md": {
       "url": "https://github.com/ThorFuchs/Swift-MD.git",
-      "version": "1.3.0",
-      "revision": "f0c14f24583d0af26921d6e058482c032719e89f"
+      "version": "1.4.0",
+      "revision": "92e1e20f571a40099c2e2183f3a094859565e59d"
     }
   },
   "swifthtml_tested_revision": "54eb43255083dcfcb9beca6c519c56389e7baaa5",
-  "release_review_required": true
+  "release_review_required": true,
+  "final_main_qualification": {
+    "source_commit": "92e1e20f571a40099c2e2183f3a094859565e59d",
+    "source_tree": "7b1c0a7ab2b8051f2b43fc46892a6faaa46656a5",
+    "run_id": 47145769552,
+    "artifacts": [
+      {
+        "host": "ubuntu-24.04",
+        "artifact_id": 15746816640,
+        "archive_sha256": "8c51fff3cbf8bc97d15546b4afb577234805da53a2273b3ac57b96fad2be1ea8",
+        "graph_receipt_sha256": "f67d5cf52b276e04d44c3fcb352936c13633b8767e9e47834b25a9d1cb3f72f1"
+      },
+      {
+        "host": "xcode-27",
+        "artifact_id": 15746297533,
+        "archive_sha256": "7b6577af3b214c98b373247e122598905a625fb68ab7fc5122a41ac0abe61e30",
+        "graph_receipt_sha256": "f67d5cf52b276e04d44c3fcb352936c13633b8767e9e47834b25a9d1cb3f72f1"
+      }
+    ],
+    "resolved": {
+      "swift-asn1": {
+        "revision": "811e7af3a1829600a9bc34e03ff70d2e849c28c7",
+        "version": "1.7.6"
+      },
+      "swift-crypto": {
+        "revision": "da9d28d69ebe3894b18376c8f2395c2f37b8448f",
+        "version": "4.5.2"
+      },
+      "swift-gfm": {
+        "revision": "56b02dc07cc07f143e4886c38ff521a2299e5dfd",
+        "version": "1.2.0"
+      },
+      "swift-highlight": {
+        "revision": "50b0dcf73cb8c27d0d402f52efa1e294cc3d50ee",
+        "version": "1.1.0"
+      },
+      "swift-html": {
+        "revision": "54eb43255083dcfcb9beca6c519c56389e7baaa5",
+        "version": "0.1.1"
+      }
+    }
+  }
 }
